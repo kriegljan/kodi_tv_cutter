@@ -1,0 +1,51 @@
+{
+  "_comment": [
+    "Hand-made reference cuts, read with VideoReDo TVSuite 4. Verified visually with exact frame extraction (2026-11-22).",
+    "Timecodes are HH:MM:SS.FF where FF is the FRAME number within the second (frame 0 = first video frame).",
+    "VideoReDo's numbering is identical to ours: frame index = (pts - first video pts) * fps.",
+    "last_kept = last frame kept before the cut, first_kept = first frame kept after it.",
+    "last_kept null = cut from the beginning of the recording.",
+    "ad_end = first frame after the ads (= first frame of the repeated movie part).",
+    "first_new = first frame after the repeat that was not shown before the break. In the repeat case the",
+    "  author's first_kept shows the same picture as last_kept (one duplicated frame); first_new = first_kept + 1.",
+    "Frame rates: VOX/kabel eins MPEG-2 576 SD 25 fps, Das Erste H.264 720p 50 fps.",
+    "Recordings live in $TVCUTTER_SAMPLES (default ~/Documents/recording_tests)."
+  ],
+  "recordings": {
+    "Cinderella Story-VOX2025-01-0110-45.ts": {
+      "fps": 25,
+      "source_note": "cinderella cutlist.txt: '2:10.05 - 06:55.09 (ad finished at 05:34:20)'",
+      "cuts": [
+        {
+          "last_kept": "00:02:10.05",
+          "first_kept": "00:06:55.09",
+          "ad_end": "00:05:34.20",
+          "first_new": "00:06:55.10",
+          "verified": "last_kept #3255 last movie frame, #3256 red trailer frame; ad_end #8370 first frame after VOX ident; first_kept #10384 == picture of #3255; #10385 first new frame"
+        }
+      ]
+    },
+    "Dame, König, As, Spion-Das Erste2025-08-0302-45.ts": {
+      "fps": 50,
+      "source_note": "dame cutlist.txt: '00:35.25 (beginning of the movie, no ad)'",
+      "cuts": [
+        {
+          "last_kept": null,
+          "first_kept": "00:00:35.25",
+          "verified": "dark fade, not verifiable at frame level from thumbnails (border disappears ~#1773)"
+        }
+      ]
+    },
+    "Ice Age - Kollision voraus!-kabel eins2025-06-1720-14.ts": {
+      "fps": 25,
+      "source_note": "ice age cutlist.txt: '00:58.18 - 04:52.01'",
+      "cuts": [
+        {
+          "last_kept": "00:00:58.18",
+          "first_kept": "00:04:52.01",
+          "verified": "#1468 last movie frame, #1469 Pampers ad; #7300 last trailer frame, #7301 first movie frame"
+        }
+      ]
+    }
+  }
+}

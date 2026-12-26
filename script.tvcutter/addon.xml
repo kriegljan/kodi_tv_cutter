@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.tvcutter" name="TV Cutter" version="0.5.4" provider-name="tvcutter">
+	<requires>
+		<!-- Kodi 21 Omega (LibreELEC 12.2.x ships Kodi 21.3, Python 3.11) -->
+		<import addon="xbmc.python" version="3.0.1"/>
+	</requires>
+	<extension point="xbmc.python.script" library="default.py">
+		<provides>executable</provides>
+	</extension>
+	<extension point="xbmc.service" library="service.py"/>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<summary lang="en_GB">Cut TV recordings with the remote control</summary>
+		<summary lang="de_DE">TV-Aufnahmen mit der Fernbedienung schneiden</summary>
+		<description lang="en_GB">Mark commercial breaks while watching a recording and cut the file losslessly with ffmpeg. Optional: name the movie "Title (Year)" via The Movie Database, so Kodi's movie library recognises it (needs your own free TMDB API key, see the settings). On LibreELEC install the "FFmpeg Tools" add-on first.</description>
+		<description lang="de_DE">Werbeblöcke beim Anschauen einer Aufnahme markieren und die Datei mit ffmpeg verlustfrei schneiden. Optional: den Film über The Movie Database „Titel (Jahr)“ benennen, damit Kodis Filmbibliothek ihn erkennt (braucht einen eigenen, kostenlosen TMDB-API-Schlüssel, siehe Einstellungen). Unter LibreELEC zuerst das Add-on „FFmpeg Tools“ installieren.</description>
+		<disclaimer lang="en_GB">This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</disclaimer>
+		<disclaimer lang="de_DE">Dieses Produkt verwendet TMDB und die TMDB-APIs, wird aber von TMDB weder unterstützt noch zertifiziert oder anderweitig genehmigt.</disclaimer>
+		<license>GPL-2.0-or-later</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
+		<news>v0.5.4: without ffmpeg TV Cutter offers to install FFmpeg Tools (LibreELEC, CoreELEC) or explains how to get ffmpeg. v0.5.3: output folder on a network share (smb://), cut in the foreground with progress and Cancel, no idle shutdown while cutting, offer to delete the recording afterwards; the TMDB search now needs your own free TMDB API key (settings &gt; Output). v0.5.2: add-on icon</news>
+	</extension>
+</addon>

@@ -1,0 +1,115 @@
+v0.5.4 (2026-12-26)
+- Without ffmpeg TV Cutter offers to install the "FFmpeg Tools" add-on right away
+  (LibreELEC, CoreELEC); on other systems it explains how to get ffmpeg. The ffmpeg /
+  ffprobe path settings (Cutting) are now shown at the standard settings level
+- The add-on contains its license (GPL v2, LICENSE.txt)
+
+v0.5.3 (2026-12-26)
+- Output folder on a network share (smb://, nfs://): the cut is written next to the
+  recording and then copied into the share (cutting there failed with "Read-only
+  file system"). Passwords in share paths no longer appear in kodi.log or dialogs
+- Settings > Cutting > "Cut and copy": in the background (as before) or in the
+  foreground - TV Cutter stays open with a progress window (step, percent, time left)
+  and a Cancel button that asks first. Cancel now also stops a running ffmpeg
+- Kodi's idle shutdown is blocked while cutting/copying
+- Afterwards TV Cutter asks whether to delete the original recording (Keep is
+  preselected; TVHeadend recordings are removed through TVHeadend). Can be switched off
+- TMDB search only with your own free TMDB API key (settings > Output); TV Cutter no
+  longer ships a key. Settings > Output > "What is it for, how do I get a key?"
+  explains what the search brings ("Title (Year)" names Kodi's movie library
+  recognises) and how to get the key. A wrong key is reported as such
+
+v0.5.2 (2026-12-25)
+- Add-on icon (scissors cutting the ad out of the timeline)
+
+v0.5.1 (2026-12-24)
+- German translation (Kodi with a German interface shows TV Cutter in German), incl.
+  the key names (Rot, Vorspulen, Strg+...) and the cut list's ANFANG / ENDE
+
+v0.5.0 (2026-12-24)
+- Cuts lie between frames: a red cut bar in the frame strip (instead of the yellow
+  box) sits after the frame in the big picture, and a mark cuts there. Changed: the
+  2nd mark (end of the ad) is now set with the *last frame of the ad* in the picture,
+  no longer the first kept frame. Jumps to marks and cuts show the frame before them
+- Scene cuts (settings > Editor > Scene cuts, switch off on slow devices): for a mark
+  set near a cut (default: within 2 s, adjustable) the cut is searched in the
+  background and the editor asks whether to move the mark there; undo moves it back.
+  Black frames between ads and fades to black count as cuts; the audio decides
+  between several cuts nearby
+- New actions "previous / next scene cut" for own keys (settings > Editor > Assign
+  keys): paused they step to the frame before the cut, playing Kodi jumps there;
+  the cuts around the position are searched in the background
+- Removed the preview mode and its button (playing skipped the cuts). The Pause button
+  now spans the panel, Cut and Abort below it. An own key assigned to "Preview on/off"
+  is dropped
+- "Key mapping" button (bottom right) instead of the key hints below the timeline: all
+  actions with their keys, the panel next to the list explains the focused one, and
+  "Change keys..." opens the Assign keys list right in the editor (new keys work at once)
+- Recording title above the video, "Cut list" above the cut list; list and buttons span
+  the height of the video
+- The info line no longer shows the frame number (time / duration and PAUSED/PLAYING)
+- Timeline: the parts that stay are green (the cuts red)
+- Fix: Kodi could crash (segfault) in the editor when a key (e.g. pause) and the
+  background work looked up screen controls at the same time
+- Fix: Assign keys could take the key just assigned to one action for the next action
+  as well, without any key being pressed
+
+v0.4.0 (2026-12-23)
+- Settings > Editor > "Assign keys...": give any editor action (mark, undo, next mark,
+  play/pause, the six steps, preview, leave) its own key - select the action and press
+  the key, e.g. a colour button. While waiting for the key, Kodi does not act on it
+  (Play no longer resumes music behind the settings, Red does not open the TV window).
+  Asks before taking a key from another action; arrows, OK and Back stay navigation.
+- Own keys are shown in a second help line of the editor
+
+v0.3.0 (2026-12-20)
+- New default key layout: left/right = 10 s / 1 frame, FF/Rew = 30 s / 5 frames,
+  Skip = 120 s / 25 frames, OK = mark, play/pause = pause. The focus sits on the
+  video (blue border); up/down reach the cut list and buttons, back returns.
+  The number-key layout stays available (setting "Remote control keys")
+- Much more responsive: control updates only when something changes (each one waits
+  for Kodi's GUI lock), frame keys never wait for Kodi's player, Kodi follows paused
+  steps only when stepping stops, the cut list is saved only when it changes
+- Frame strip fills in piece by piece (visible frames first, then preloading in the
+  stepping direction); moving elsewhere cancels decoding that is no longer needed
+- Fix: keys pressed while a dialog was open (naming, save?) were carried out on the
+  editor (since 0.2.3)
+
+v0.2.4 (2026-11-22)
+- Play/pause key = the editor's play/pause button: same code, no more waiting for
+  Kodi's player state first (a key pressed while Kodi was seeking could get lost)
+- Keys are no longer ignored while Kodi shows its loading spinner (slow seeks, e.g.
+  recordings on an external HDD); only real dialogs (save?, naming, ...) block them
+- Log warning when a player key reaches Kodi itself (a key name the editor's keymap
+  does not know): Kodi's debug log ("OnKey") then shows which name the remote sends
+
+v0.2.3 (2026-11-22)
+- Fix: with the editor open, Kodi could control and start other playback behind it
+  (e.g. the music played before): play/pause/stop/skip/fast-forward keys now go to the
+  editor only (keyboard, remote/CEC, media keys), and the recording is the only item of
+  its own playlist, so reaching its end no longer continues with the music
+- Anything else that starts playing behind the editor (remote apps) is replaced by the
+  recording after ~1 s; the editor no longer takes over the music's play time at start
+- Stop key: asks to save and leaves the editor (Kodi no longer stops the recording first)
+- Fix: crash when a key and the end-of-recording check saved the cut list at once
+- Keys pressed while a dialog is open no longer act on the editor behind it
+
+v0.2.2 (2026-11-22)
+- TMDB attribution: logo shown with the search results, notice in the
+  add-on info and the settings
+
+v0.2.1 (2026-11-22)
+- TMDB search works without setup: the add-on ships its own TMDB key;
+  the setting is now an optional override
+
+v0.2.0 (2026-11-22)
+- Frame-exact "smart" cutting (re-encodes only around the cuts), default cut mode
+- Output folder setting, optional folder per movie
+- Naming: cleaned recording title, manual input or search on The Movie Database ("Title (Year)")
+- Number keys are routed to the editor via a temporary keymap: Kodi's jump-to-time input
+  ("9" + pause -> 00:00:09) can no longer interfere
+- Pause state is reconciled with Kodi continuously; playback "rescue" only after a real stop
+
+v0.1.0 (2026-11-22)
+- First version: recording list (TVHeadend + local folder), windowed editor with frame strip,
+  marks, repeat detection, keyframe cutting
