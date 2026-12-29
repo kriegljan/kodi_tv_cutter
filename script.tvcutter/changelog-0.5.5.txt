@@ -1,0 +1,26 @@
+v0.5.5 (2026-12-29)
+- Smart cut: audio and subtitles are interleaved with the picture again when a
+  subtitle (or audio) stream is sparse or empty in a part - e.g. the DVB subtitle
+  stream of a concert. The audio could end up minutes ahead of the picture in the
+  file (players reading it in order lose the sound), with an empty stream ffprobe
+  could not even read the video parameters
+- Smart cut: a track without sound in a part no longer makes the smart cut fail
+  (the keyframe cut was used instead)
+- Smart cut: H.264 recordings with IDR keyframes (x264, some broadcasters) are no
+  longer re-encoded completely - that was slow and could make the file larger than
+  the recording
+- Sound check after every cut: compares the sound of the movie with the recording
+  (and, settings > Cutting, expert level, optionally decodes every audio track). If
+  the smart cut's sound looks wrong, a keyframe cut is made as well and the better
+  one kept; otherwise TV Cutter warns and does not offer to delete the recording
+- Logs: one file per cut job (profile/logs, the newest 10) with versions, settings,
+  the recording's streams, the cut list, ffmpeg's warnings and the sound check
+- Fast (keyframe) cut: after an audio track has ended in the recording (e.g. an audio
+  description track), the following parts are no longer shifted by seconds (gaps in
+  the movie, sound ahead of the picture)
+- Smart cut: recordings whose timestamps are slightly off the frame grid no longer
+  fall back to the keyframe cut ("keyframe not found")
+- Settings > Help > "Send logs to the developer": uploads TV Cutter's logs to
+  paste.kodi.tv (like Kodi's Logfile Uploader) and shows the link to report as a
+  GitHub issue, with a QR code that opens the new issue on a phone.
+  New dependency: script.module.pyqrcode (official Kodi repository)

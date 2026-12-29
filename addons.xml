@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.tvcutter" name="TV Cutter Repository" version="1.0.0" provider-name="tvcutter">
+	<extension point="xbmc.addon.repository" name="TV Cutter Repository">
+		<dir>
+			<info compressed="false">https://raw.githubusercontent.com/kriegljan/kodi_tv_cutter/kodi-repo/addons.xml</info>
+			<checksum>https://raw.githubusercontent.com/kriegljan/kodi_tv_cutter/kodi-repo/addons.xml.md5</checksum>
+			<datadir zip="true">https://raw.githubusercontent.com/kriegljan/kodi_tv_cutter/kodi-repo/</datadir>
+			<hashes>sha256</hashes>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Updates for TV Cutter</summary>
+		<summary lang="de_DE">Updates für TV Cutter</summary>
+		<description lang="en_GB">Installs TV Cutter and keeps it up to date.</description>
+		<description lang="de_DE">Installiert TV Cutter und hält es aktuell.</description>
+		<platform>all</platform>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+	</extension>
+</addon>
+<addon id="script.tvcutter" name="TV Cutter" version="0.5.5" provider-name="tvcutter">
+	<requires>
+		<!-- Kodi 21 Omega (LibreELEC 12.2.x ships Kodi 21.3, Python 3.11) -->
+		<import addon="xbmc.python" version="3.0.1"/>
+		<!-- QR code of the uploaded log (settings > Help), as Team Kodi's Logfile Uploader -->
+		<import addon="script.module.pyqrcode" version="1.2.1+matrix.1"/>
+	</requires>
+	<extension point="xbmc.python.script" library="default.py">
+		<provides>executable</provides>
+	</extension>
+	<extension point="xbmc.service" library="service.py"/>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<summary lang="en_GB">Cut TV recordings with the remote control</summary>
+		<summary lang="de_DE">TV-Aufnahmen mit der Fernbedienung schneiden</summary>
+		<description lang="en_GB">Mark commercial breaks while watching a recording and cut the file losslessly with ffmpeg. Optional: name the movie "Title (Year)" via The Movie Database, so Kodi's movie library recognises it (needs your own free TMDB API key, see the settings). On LibreELEC install the "FFmpeg Tools" add-on first.</description>
+		<description lang="de_DE">Werbeblöcke beim Anschauen einer Aufnahme markieren und die Datei mit ffmpeg verlustfrei schneiden. Optional: den Film über The Movie Database „Titel (Jahr)“ benennen, damit Kodis Filmbibliothek ihn erkennt (braucht einen eigenen, kostenlosen TMDB-API-Schlüssel, siehe Einstellungen). Unter LibreELEC zuerst das Add-on „FFmpeg Tools“ installieren.</description>
+		<disclaimer lang="en_GB">This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</disclaimer>
+		<disclaimer lang="de_DE">Dieses Produkt verwendet TMDB und die TMDB-APIs, wird aber von TMDB weder unterstützt noch zertifiziert oder anderweitig genehmigt.</disclaimer>
+		<license>GPL-2.0-or-later</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
+		<news>v0.5.5: fixes cuts without sound (audio far ahead of the picture when a subtitle or audio track was empty) and cuts larger than the recording (H.264 with IDR keyframes was re-encoded completely); a sound check after every cut; settings &gt; Help &gt; Send logs to the developer. v0.5.4: without ffmpeg TV Cutter offers to install FFmpeg Tools (LibreELEC, CoreELEC) or explains how to get ffmpeg. v0.5.3: output folder on a network share (smb://), cut in the foreground with progress and Cancel, no idle shutdown while cutting, offer to delete the recording afterwards</news>
+	</extension>
+</addon>
+</addons>
