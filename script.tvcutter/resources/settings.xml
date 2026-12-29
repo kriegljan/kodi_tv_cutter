@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings version="1">
+	<section id="script.tvcutter">
+		<category id="recordings" label="32100">
+			<group id="1" label="32101">
+				<setting id="tvh_enabled" type="boolean" label="32102">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="tvh_host" type="string" label="32103">
+					<level>0</level>
+					<default>localhost</default>
+					<dependencies><dependency type="enable" setting="tvh_enabled">true</dependency></dependencies>
+					<control type="edit" format="string"/>
+				</setting>
+				<setting id="tvh_port" type="integer" label="32104">
+					<level>0</level>
+					<default>9981</default>
+					<dependencies><dependency type="enable" setting="tvh_enabled">true</dependency></dependencies>
+					<control type="edit" format="integer"/>
+				</setting>
+				<setting id="tvh_user" type="string" label="32105">
+					<level>0</level>
+					<default/>
+					<constraints><allowempty>true</allowempty></constraints>
+					<dependencies><dependency type="enable" setting="tvh_enabled">true</dependency></dependencies>
+					<control type="edit" format="string"/>
+				</setting>
+				<setting id="tvh_pass" type="string" label="32106">
+					<level>0</level>
+					<default/>
+					<constraints><allowempty>true</allowempty></constraints>
+					<dependencies><dependency type="enable" setting="tvh_enabled">true</dependency></dependencies>
+					<control type="edit" format="string"><hidden>true</hidden></control>
+				</setting>
+				<setting id="tvh_path_remote" type="string" label="32107">
+					<level>2</level>
+					<default/>
+					<constraints><allowempty>true</allowempty></constraints>
+					<dependencies><dependency type="enable" setting="tvh_enabled">true</dependency></dependencies>
+					<control type="edit" format="string"/>
+				</setting>
+				<setting id="tvh_path_local" type="string" label="32108">
+					<level>2</level>
+					<default/>
+					<constraints><allowempty>true</allowempty></constraints>
+					<dependencies><dependency type="enable" setting="tvh_enabled">true</dependency></dependencies>
+					<control type="edit" format="string"/>
+				</setting>
+			</group>
+			<group id="2" label="32109">
+				<setting id="local_folder" type="path" label="32110">
+					<level>0</level>
+					<default>/storage/recordings</default>
+					<constraints>
+						<allowempty>true</allowempty>
+						<writable>false</writable>
+					</constraints>
+					<control type="button" format="path"/>
+				</setting>
+			</group>
+		</category>
+		<category id="editor" label="32120">
+			<group id="1" label="32121">
+				<setting id="second_step_small" type="integer" label="32122">
+					<level>0</level><default>10</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>600</maximum></constraints>
+					<control type="edit" format="integer"/>
+				</setting>
+				<setting id="second_step_medium" type="integer" label="32123">
+					<level>0</level><default>30</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>600</maximum></constraints>
+					<control type="edit" format="integer"/>
+				</setting>
+				<setting id="second_step_large" type="integer" label="32124">
+					<level>0</level><default>120</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>1800</maximum></constraints>
+					<control type="edit" format="integer"/>
+				</setting>
+			</group>
+			<group id="2" label="32125">
+				<setting id="frame_step_small" type="integer" label="32122">
+					<level>0</level><default>1</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>250</maximum></constraints>
+					<control type="edit" format="integer"/>
+				</setting>
+				<setting id="frame_step_medium" type="integer" label="32123">
+					<level>0</level><default>5</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>250</maximum></constraints>
+					<control type="edit" format="integer"/>
+				</setting>
+				<setting id="frame_step_large" type="integer" label="32124">
+					<level>0</level><default>25</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>1000</maximum></constraints>
+					<control type="edit" format="integer"/>
+				</setting>
+			</group>
+			<group id="4">
+				<setting id="key_layout" type="integer" label="32157">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="32158">0</option>
+							<option label="32159">1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string"/>
+				</setting>
+				<setting id="assign_keys" type="action" label="32160">
+					<level>0</level>
+					<data>RunScript(script.tvcutter,keys)</data>
+					<constraints><allowempty>true</allowempty></constraints>
+					<control type="button" format="action"><close>false</close></control>
+				</setting>
+				<setting id="block_jump_to_time" type="boolean" label="32156">
+					<level>1</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="start_with_cut" type="boolean" label="32074">
+					<level>0</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+			</group>
+			<group id="3" label="32126">
+				<setting id="detect_repeat" type="boolean" label="32127">
+					<level>0</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="repeat_search_seconds" type="integer" label="32128">
+					<level>2</level><default>180</default>
+					<constraints><minimum>30</minimum><step>10</step><maximum>600</maximum></constraints>
+					<dependencies><dependency type="enable" setting="detect_repeat">true</dependency></dependencies>
+					<control type="edit" format="integer"/>
+				</setting>
+			</group>
+			<group id="5" label="32202">
+				<setting id="snap_marks" type="boolean" label="32203">
+					<level>0</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="snap_range" type="integer" label="32204">
+					<level>0</level><default>2</default>
+					<constraints><minimum>1</minimum><step>1</step><maximum>10</maximum></constraints>
+					<dependencies><dependency type="enable" setting="snap_marks">true</dependency></dependencies>
+					<control type="edit" format="integer"/>
+				</setting>
+				<setting id="cut_skipping" type="boolean" label="32205">
+					<level>0</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+			</group>
+		</category>
+		<category id="output" label="32150">
+			<group id="1">
+				<setting id="output_folder" type="path" label="32151">
+					<level>0</level>
+					<default/>
+					<constraints>
+						<allowempty>true</allowempty>
+						<writable>true</writable>
+					</constraints>
+					<control type="button" format="path"/>
+				</setting>
+				<setting id="output_subfolder" type="boolean" label="32152">
+					<level>0</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+			</group>
+			<!-- optional, each user's own free key (TV Cutter ships none); help = text
+			     at the bottom of the settings window while the entry has the focus -->
+			<group id="2" label="32153">
+				<setting id="tmdb_help" type="action" label="32260" help="32261">
+					<level>0</level>
+					<data>RunScript(script.tvcutter,tmdb)</data>
+					<constraints><allowempty>true</allowempty></constraints>
+					<control type="button" format="action"><close>false</close></control>
+				</setting>
+				<setting id="tmdb_key" type="string" label="32154" help="32262">
+					<level>0</level>
+					<default/>
+					<constraints><allowempty>true</allowempty></constraints>
+					<control type="edit" format="string"/>
+				</setting>
+				<setting id="tmdb_language" type="string" label="32155" help="32263">
+					<level>1</level>
+					<default>de-DE</default>
+					<control type="edit" format="string"/>
+				</setting>
+			</group>
+		</category>
+		<category id="cutting" label="32130">
+			<group id="1">
+				<setting id="run_mode" type="integer" label="32132">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="32133">0</option>
+							<option label="32134">1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string"/>
+				</setting>
+				<setting id="ask_delete" type="boolean" label="32135">
+					<level>0</level><default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="cut_mode" type="integer" label="32140">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="32141">0</option>
+							<option label="32142">1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string"/>
+				</setting>
+				<!-- the sound check after a cut always compares packets; this adds decoding -->
+				<setting id="audio_decode_check" type="boolean" label="32143" help="32144">
+					<level>3</level><default>false</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="nice_level" type="integer" label="32131">
+					<level>2</level><default>15</default>
+					<constraints><minimum>0</minimum><step>1</step><maximum>19</maximum></constraints>
+					<control type="slider" format="integer"><popup>false</popup></control>
+				</setting>
+				<setting id="ffmpeg_path" type="path" label="32034">
+					<level>1</level>
+					<default/>
+					<constraints>
+						<allowempty>true</allowempty>
+						<writable>false</writable>
+					</constraints>
+					<control type="button" format="file"/>
+				</setting>
+				<setting id="ffprobe_path" type="path" label="32035">
+					<level>1</level>
+					<default/>
+					<constraints>
+						<allowempty>true</allowempty>
+						<writable>false</writable>
+					</constraints>
+					<control type="button" format="file"/>
+				</setting>
+			</group>
+		</category>
+		<category id="help" label="32270">
+			<group id="1">
+				<setting id="send_logs" type="action" label="32271" help="32272">
+					<level>0</level>
+					<data>RunScript(script.tvcutter,sendlogs)</data>
+					<constraints><allowempty>true</allowempty></constraints>
+					<control type="button" format="action"><close>false</close></control>
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>

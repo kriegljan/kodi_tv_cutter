@@ -1,0 +1,60 @@
+{
+  "_comment": [
+    "Programme boundaries for the scene cut detection (tvcutter/cutdetect.py, devtools/cut_eval.py).",
+    "frame = first frame of the new segment (boundary between frame-1 and frame).",
+    "kinds: the mark kinds a user would set there: 1 = last kept frame before an ad (mark at frame-1),",
+    "  2 = first kept frame after it (mark at frame). At a black separator, kind 1 belongs to the",
+    "  first black frame and kind 2 to the first frame after the black run.",
+    "accept (optional): range [lo, hi] of acceptable results instead of the exact frame.",
+    "group gt: the cuts of ground_truth.json. group spot: ad <-> ad / ad <-> trailer boundaries inside the",
+    "  ad blocks, found as hard cut + audio gap and verified on contact sheets (2026-12-23) - so they are",
+    "  biased towards boundaries with an audio gap. Excluded as not frame-definable: wipe transitions",
+    "  (Cinderella 6649, 8241-8252; Ice Age 5800, 6557) and cuts inside one ad (Cinderella 4167, 5552)."
+  ],
+  "recordings": {
+    "Cinderella Story-VOX2025-01-0110-45.ts": {
+      "fps": 25,
+      "boundaries": [
+        {"frame": 3256, "kinds": [1], "group": "gt", "note": "movie -> red trailer frame (flash), movie cuts at -63/-37 frames are visually stronger"},
+        {"frame": 8370, "kinds": [2], "group": "gt", "note": "VOX ident -> movie (ad end)"},
+        {"frame": 10385, "kinds": [2], "group": "gt", "note": "end of the repeated movie part"},
+        {"frame": 3506, "kinds": [2], "group": "spot", "note": "red-ball wipe -> VOX ident"},
+        {"frame": 3718, "kinds": [1, 2], "group": "spot", "note": "VOX ident -> Febreze"},
+        {"frame": 4218, "kinds": [1], "group": "spot", "note": "Febreze -> black 4218-4221"},
+        {"frame": 4222, "kinds": [2], "group": "spot", "note": "black -> Em-eukal"},
+        {"frame": 4472, "kinds": [1], "group": "spot", "note": "Em-eukal -> black 4472-4475"},
+        {"frame": 4476, "kinds": [2], "group": "spot", "note": "black -> Penny"},
+        {"frame": 5252, "kinds": [1], "group": "spot", "note": "fade -> black 5252-5261"},
+        {"frame": 5262, "kinds": [2], "group": "spot", "note": "black -> ThermaCare"},
+        {"frame": 5637, "kinds": [1], "group": "spot", "note": "Angelini -> black 5637-5640"},
+        {"frame": 5641, "kinds": [2], "group": "spot", "note": "black -> JYSK"},
+        {"frame": 6016, "kinds": [1], "group": "spot", "note": "JYSK -> black 6016-6019"},
+        {"frame": 6020, "kinds": [2], "group": "spot", "note": "black -> next spot (fade in)"},
+        {"frame": 6520, "kinds": [1], "group": "spot", "note": "Braun -> black 6520-6523"},
+        {"frame": 6524, "kinds": [2], "group": "spot", "note": "black -> VOX ident"}
+      ]
+    },
+    "Ice Age - Kollision voraus!-kabel eins2025-06-1720-14.ts": {
+      "fps": 25,
+      "boundaries": [
+        {"frame": 1469, "kinds": [1], "group": "gt", "note": "movie -> Pampers ad"},
+        {"frame": 7301, "kinds": [2], "group": "gt", "note": "trailer -> movie"},
+        {"frame": 1969, "kinds": [1, 2], "group": "spot", "note": "Pampers -> trailer"},
+        {"frame": 2219, "kinds": [1, 2], "group": "spot", "note": "trailer -> WERBUNG bumper"},
+        {"frame": 2344, "kinds": [1, 2], "group": "spot", "note": "WERBUNG bumper -> Fielmann"},
+        {"frame": 2969, "kinds": [1, 2], "group": "spot", "note": "Kinder bueno -> next ad"},
+        {"frame": 3344, "kinds": [1, 2], "group": "spot", "note": "Dell/Intel -> Pril"},
+        {"frame": 3801, "kinds": [1, 2], "group": "spot", "note": "McDonald's -> Volvic"},
+        {"frame": 4301, "kinds": [1, 2], "group": "spot", "note": "WERBUNG ENDE bumper -> trailer"},
+        {"frame": 5051, "kinds": [1], "group": "spot", "note": "joyn -> orange wipe (kind 2 would be inside the wipe)"}
+      ]
+    },
+    "Dame, König, As, Spion-Das Erste2025-08-0302-45.ts": {
+      "fps": 50,
+      "boundaries": [
+        {"frame": 1775, "kinds": [2], "group": "fade", "accept": [1768, 1841],
+         "note": "fade to black 1750-1767, black 1768-1836, fade in from 1837 (1837-1840 mean luma ~4, still black on screen; 1841 first visible picture): any cut in the black is invisible"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# the owner's TMDB key: never in the sources; only in the admin zip (pack.py --admin)
+# and the dev add-on (symlink) - public zips and the repository have none
+tmdb_access.txt
+script.tvcutter/resources/tmdb_token
+
+# build output (devtools/pack.py)
+dist/
+
+__pycache__/
+*.py[co]

@@ -1,0 +1,1046 @@
+# Kodi Media Center language file
+# Addon id: script.tvcutter
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de_DE\n"
+
+msgctxt "#32001"
+msgid "Kept until {} - now mark the end of the ad (its last frame in the picture)"
+msgstr "Behalten bis {} - jetzt das Ende der Werbung markieren (ihr letztes Bild groß im Bild)"
+
+msgctxt "#32002"
+msgid "Kept again from {} ({} cuts)"
+msgstr "Wieder behalten ab {} ({} Schnitte)"
+
+msgctxt "#32003"
+msgid "Undone"
+msgstr "Rückgängig gemacht"
+
+msgctxt "#32004"
+msgid "Nothing to do"
+msgstr "Nichts zu tun"
+
+msgctxt "#32006"
+msgid "TV Cutter needs the programs ffmpeg and ffprobe. Please install the add-on \"FFmpeg Tools\": Add-ons > Install from repository > {} Add-ons > Program add-ons > FFmpeg Tools."
+msgstr "TV Cutter braucht die Programme ffmpeg und ffprobe. Bitte das Add-on „FFmpeg Tools“ installieren: Add-ons > Aus Repository installieren > {} Add-ons > Programm-Add-ons > FFmpeg Tools."
+
+msgctxt "#32008"
+msgid "TV Cutter needs the programs ffmpeg and ffprobe. Install the package \"ffmpeg\" (e.g. sudo apt install ffmpeg), or enter the paths of both programs in TV Cutter's settings (Cutting > ffmpeg binary, ffprobe binary)."
+msgstr "TV Cutter braucht die Programme ffmpeg und ffprobe. Das Paket „ffmpeg“ installieren (z. B. sudo apt install ffmpeg) oder die Pfade beider Programme in den Einstellungen von TV Cutter eintragen (Schneiden > ffmpeg-Programm, ffprobe-Programm)."
+
+msgctxt "#32009"
+msgid "TV Cutter needs the programs ffmpeg and ffprobe. Download ffmpeg (ffmpeg.org/download.html), then enter the paths of both programs in TV Cutter's settings (Cutting > ffmpeg binary, ffprobe binary)."
+msgstr "TV Cutter braucht die Programme ffmpeg und ffprobe. ffmpeg herunterladen (ffmpeg.org/download.html) und die Pfade beider Programme in den Einstellungen von TV Cutter eintragen (Schneiden > ffmpeg-Programm, ffprobe-Programm)."
+
+msgctxt "#32013"
+msgid "TV Cutter needs the programs ffmpeg and ffprobe, which Kodi can't run on Android - TV Cutter doesn't work there."
+msgstr "TV Cutter braucht die Programme ffmpeg und ffprobe, die Kodi unter Android nicht ausführen kann - dort funktioniert TV Cutter nicht."
+
+msgctxt "#32007"
+msgid "The end of the ad must be after its start"
+msgstr "Das Ende der Werbung muss nach ihrem Anfang liegen"
+
+msgctxt "#32010"
+msgid "Cut list"
+msgstr "Schnittliste"
+
+msgctxt "#32011"
+msgid "Cut from beginning (current frame = first kept)"
+msgstr "Schnitt ab Anfang (aktuelles Bild = erstes behaltenes)"
+
+msgctxt "#32012"
+msgid "Cut to end (current frame = last kept)"
+msgstr "Schnitt bis Ende (aktuelles Bild = letztes behaltenes)"
+
+msgctxt "#32014"
+msgid "Start cutting"
+msgstr "Schneiden starten"
+
+msgctxt "#32015"
+msgid "Clear all cuts"
+msgstr "Alle Schnitte löschen"
+
+msgctxt "#32017"
+msgid "Jump to"
+msgstr "Springen zu"
+
+msgctxt "#32018"
+msgid "Delete cut"
+msgstr "Schnitt löschen"
+
+msgctxt "#32019"
+msgid "Cutting started in background"
+msgstr "Schneiden im Hintergrund gestartet"
+
+msgctxt "#32020"
+msgid "Cutting finished"
+msgstr "Schneiden fertig"
+
+msgctxt "#32021"
+msgid "Cutting failed - see kodi.log"
+msgstr "Schneiden fehlgeschlagen - siehe kodi.log"
+
+msgctxt "#32022"
+msgid "Copying to the network folder failed - the movie is in the recordings folder"
+msgstr "Kopieren in den Netzwerkordner fehlgeschlagen - der Film liegt im Aufnahmeordner"
+
+msgctxt "#32023"
+msgid "Copying to the network folder"
+msgstr "Kopieren in den Netzwerkordner"
+
+msgctxt "#32024"
+msgid "Cutting"
+msgstr "Schneiden"
+
+msgctxt "#32025"
+msgid "about {} min left"
+msgstr "noch ca. {} min"
+
+msgctxt "#32026"
+msgid "less than a minute left"
+msgstr "noch weniger als eine Minute"
+
+msgctxt "#32027"
+msgid "Stop cutting?"
+msgstr "Schneiden abbrechen?"
+
+msgctxt "#32028"
+msgid "Cutting cancelled"
+msgstr "Schneiden abgebrochen"
+
+msgctxt "#32029"
+msgid "Finished: {}\nDelete the original recording?\n{}"
+msgstr "Fertig: {}\nOriginalaufnahme löschen?\n{}"
+
+msgctxt "#32030"
+msgid "Delete"
+msgstr "Löschen"
+
+msgctxt "#32031"
+msgid "Keep"
+msgstr "Behalten"
+
+msgctxt "#32032"
+msgid "Recording deleted"
+msgstr "Aufnahme gelöscht"
+
+msgctxt "#32033"
+msgid "Deleting the recording failed - see kodi.log"
+msgstr "Löschen der Aufnahme fehlgeschlagen - siehe kodi.log"
+
+msgctxt "#32034"
+msgid "ffmpeg binary (empty = auto)"
+msgstr "ffmpeg-Programm (leer = automatisch)"
+
+msgctxt "#32035"
+msgid "ffprobe binary (empty = auto)"
+msgstr "ffprobe-Programm (leer = automatisch)"
+
+msgctxt "#32036"
+msgid "Copying cancelled - the movie is in the recordings folder"
+msgstr "Kopieren abgebrochen - der Film liegt im Aufnahmeordner"
+
+msgctxt "#32037"
+msgid "Finished - but the cut movie may have no sound. Better keep the recording; the details are in the log"
+msgstr "Fertig - aber der geschnittene Film hat womöglich keinen Ton. Die Aufnahme besser behalten; Einzelheiten stehen im Log"
+
+msgctxt "#32041"
+msgid "Decoding frames..."
+msgstr "Bilder werden dekodiert..."
+
+msgctxt "#32042"
+msgid "PAUSED"
+msgstr "PAUSIERT"
+
+msgctxt "#32043"
+msgid "PLAYING"
+msgstr "WIEDERGABE"
+
+msgctxt "#32045"
+msgid "frame"
+msgstr "Bild"
+
+msgctxt "#32046"
+msgid "Checking for repeat after the break..."
+msgstr "Prüfe auf Wiederholung nach der Werbung..."
+
+msgctxt "#32047"
+msgid "About {} s of the movie are repeated after the break. Move the first kept frame to {}?"
+msgstr "Nach der Werbung wiederholen sich etwa {} s des Films. Das erste behaltene Bild auf {} setzen?"
+
+msgctxt "#32049"
+msgid "Exit (cut list is saved)"
+msgstr "Beenden (Schnittliste wird gespeichert)"
+
+msgctxt "#32050"
+msgid "TVHeadend not reachable"
+msgstr "TVHeadend nicht erreichbar"
+
+msgctxt "#32051"
+msgid "No recordings found. Check the local folder and TVHeadend settings."
+msgstr "Keine Aufnahmen gefunden. Einstellungen für den lokalen Ordner und TVHeadend prüfen."
+
+msgctxt "#32052"
+msgid "not accessible"
+msgstr "nicht zugänglich"
+
+msgctxt "#32053"
+msgid "Local folder"
+msgstr "Lokaler Ordner"
+
+msgctxt "#32054"
+msgid "Choose recording"
+msgstr "Aufnahme wählen"
+
+msgctxt "#32055"
+msgid "The file is not accessible locally: {}  - configure the path mapping in the settings."
+msgstr "Die Datei ist lokal nicht zugänglich: {}  - Pfadzuordnung in den Einstellungen festlegen."
+
+msgctxt "#32056"
+msgid "Cannot read the recording (ffprobe failed)."
+msgstr "Die Aufnahme kann nicht gelesen werden (ffprobe fehlgeschlagen)."
+
+msgctxt "#32057"
+msgid "Playback did not start."
+msgstr "Die Wiedergabe ist nicht gestartet."
+
+msgctxt "#32100"
+msgid "Recordings"
+msgstr "Aufnahmen"
+
+msgctxt "#32101"
+msgid "TVHeadend"
+msgstr "TVHeadend"
+
+msgctxt "#32102"
+msgid "Read recordings from TVHeadend"
+msgstr "Aufnahmen von TVHeadend lesen"
+
+msgctxt "#32103"
+msgid "Host"
+msgstr "Host"
+
+msgctxt "#32104"
+msgid "HTTP port"
+msgstr "HTTP-Port"
+
+msgctxt "#32105"
+msgid "User name"
+msgstr "Benutzername"
+
+msgctxt "#32106"
+msgid "Password"
+msgstr "Passwort"
+
+msgctxt "#32107"
+msgid "Path prefix reported by TVHeadend"
+msgstr "Von TVHeadend gemeldeter Pfadanfang"
+
+msgctxt "#32108"
+msgid "Replace with local path prefix"
+msgstr "Ersetzen durch lokalen Pfadanfang"
+
+msgctxt "#32109"
+msgid "Local folder"
+msgstr "Lokaler Ordner"
+
+msgctxt "#32110"
+msgid "Recordings folder"
+msgstr "Aufnahmeordner"
+
+msgctxt "#32120"
+msgid "Editor"
+msgstr "Editor"
+
+msgctxt "#32121"
+msgid "Skip while playing (seconds): 3/1, 6/4, 9/7"
+msgstr "Sprung bei Wiedergabe (Sekunden): 3/1, 6/4, 9/7"
+
+msgctxt "#32122"
+msgid "Small step (3 / 1)"
+msgstr "Kleiner Schritt (3 / 1)"
+
+msgctxt "#32123"
+msgid "Medium step (6 / 4)"
+msgstr "Mittlerer Schritt (6 / 4)"
+
+msgctxt "#32124"
+msgid "Large step (9 / 7)"
+msgstr "Großer Schritt (9 / 7)"
+
+msgctxt "#32125"
+msgid "Step while paused (frames)"
+msgstr "Schritt bei Pause (Bilder)"
+
+msgctxt "#32126"
+msgid "Repeat after commercial break"
+msgstr "Wiederholung nach der Werbung"
+
+msgctxt "#32127"
+msgid "Detect repeated movie part after a break and offer to skip it"
+msgstr "Wiederholten Filmteil nach der Werbung erkennen und Überspringen anbieten"
+
+msgctxt "#32128"
+msgid "Search range after the break (seconds)"
+msgstr "Suchbereich nach der Werbung (Sekunden)"
+
+msgctxt "#32130"
+msgid "Cutting"
+msgstr "Schneiden"
+
+msgctxt "#32131"
+msgid "Background priority (nice level, 19 = lowest)"
+msgstr "Priorität im Hintergrund (nice-Wert, 19 = niedrigste)"
+
+msgctxt "#32132"
+msgid "Cut and copy"
+msgstr "Schneiden und Kopieren"
+
+msgctxt "#32133"
+msgid "In the background (Kodi stays usable)"
+msgstr "Im Hintergrund (Kodi bleibt bedienbar)"
+
+msgctxt "#32134"
+msgid "In the foreground (progress window with Cancel)"
+msgstr "Im Vordergrund (Fortschrittsfenster mit Abbrechen)"
+
+msgctxt "#32135"
+msgid "Afterwards ask whether to delete the recording"
+msgstr "Danach fragen, ob die Aufnahme gelöscht wird"
+
+msgctxt "#32060"
+msgid "Pause"
+msgstr "Pause"
+
+msgctxt "#32061"
+msgid "Play"
+msgstr "Wiedergabe"
+
+msgctxt "#32064"
+msgid "Cut"
+msgstr "Schneiden"
+
+msgctxt "#32065"
+msgid "Abort"
+msgstr "Abbrechen"
+
+msgctxt "#32066"
+msgid "Save the cut list for this recording?"
+msgstr "Schnittliste für diese Aufnahme speichern?"
+
+msgctxt "#32067"
+msgid "Name of the cut movie"
+msgstr "Name des geschnittenen Films"
+
+msgctxt "#32068"
+msgid "The file already exists. Overwrite it?"
+msgstr "Die Datei existiert bereits. Überschreiben?"
+
+msgctxt "#32069"
+msgid "Nothing to cut - set marks first"
+msgstr "Nichts zu schneiden - zuerst Marken setzen"
+
+msgctxt "#32070"
+msgid "The name must differ from the original recording."
+msgstr "Der Name muss sich von der Originalaufnahme unterscheiden."
+
+msgctxt "#32071"
+msgid "Go to the start of the cut"
+msgstr "Zum Anfang des Schnitts"
+
+msgctxt "#32072"
+msgid "Go to the end of the cut"
+msgstr "Zum Ende des Schnitts"
+
+msgctxt "#32073"
+msgid "open"
+msgstr "offen"
+
+msgctxt "#32074"
+msgid "Start with a cut at the beginning of the recording (first mark = first kept frame)"
+msgstr "Mit einem Schnitt am Anfang der Aufnahme beginnen (erste Marke = erstes behaltenes Bild)"
+
+msgctxt "#32140"
+msgid "Cut mode"
+msgstr "Schnittmodus"
+
+msgctxt "#32141"
+msgid "Exact (re-encode only around the cuts)"
+msgstr "Exakt (nur um die Schnitte herum neu kodieren)"
+
+msgctxt "#32142"
+msgid "Fast (lossless, cuts at keyframes)"
+msgstr "Schnell (verlustfrei, Schnitte an Keyframes)"
+
+msgctxt "#32143"
+msgid "Sound check: also decode every audio track (slower)"
+msgstr "Tonprüfung: zusätzlich jede Tonspur dekodieren (langsamer)"
+
+msgctxt "#32144"
+msgid "After each cut TV Cutter compares the sound of the movie with the recording. With this it also decodes a few seconds of every audio track at three places - that finds tracks which are there but cannot be played."
+msgstr "Nach jedem Schnitt vergleicht TV Cutter den Ton des Films mit der Aufnahme. Hiermit dekodiert es zusätzlich an drei Stellen einige Sekunden jeder Tonspur - das findet Tonspuren, die zwar da sind, sich aber nicht abspielen lassen."
+
+msgctxt "#32080"
+msgid "Search The Movie Database..."
+msgstr "In The Movie Database suchen..."
+
+msgctxt "#32081"
+msgid "Enter name..."
+msgstr "Namen eingeben..."
+
+msgctxt "#32082"
+msgid "Search The Movie Database for"
+msgstr "In The Movie Database suchen nach"
+
+msgctxt "#32083"
+msgid "Save as\n{}"
+msgstr "Speichern als\n{}"
+
+msgctxt "#32084"
+msgid "Change"
+msgstr "Ändern"
+
+msgctxt "#32085"
+msgid "The Movie Database could not be reached - check the network connection."
+msgstr "The Movie Database ist nicht erreichbar - bitte die Netzwerkverbindung prüfen."
+
+msgctxt "#32086"
+msgid "No movie found for \"{}\"."
+msgstr "Kein Film gefunden für „{}“."
+
+msgctxt "#32087"
+msgid "Choose the movie"
+msgstr "Film wählen"
+
+msgctxt "#32150"
+msgid "Output"
+msgstr "Ausgabe"
+
+msgctxt "#32151"
+msgid "Output folder (empty = next to the recording)"
+msgstr "Ausgabeordner (leer = neben der Aufnahme)"
+
+msgctxt "#32152"
+msgid "Create a folder per movie (\"Title (Year)/Title (Year).ts\")"
+msgstr "Ordner pro Film anlegen („Titel (Jahr)/Titel (Jahr).ts“)"
+
+msgctxt "#32153"
+msgid "Movie search on The Movie Database (TMDB) - optional"
+msgstr "Filmsuche in The Movie Database (TMDB) - optional"
+
+msgctxt "#32154"
+msgid "Your TMDB API key (empty = no movie search)"
+msgstr "Eigener TMDB-API-Schlüssel (leer = keine Filmsuche)"
+
+msgctxt "#32155"
+msgid "Search language (e.g. de-DE, en-US)"
+msgstr "Suchsprache (z. B. de-DE, en-US)"
+
+msgctxt "#32260"
+msgid "What is it for, how do I get a key?"
+msgstr "Wozu, und wie bekomme ich einen Schlüssel?"
+
+msgctxt "#32261"
+msgid "With your own free TMDB key, TV Cutter looks up the movie and names it \"Title (Year)\" - the name Kodi's movie library recognises reliably. Select this for details and how to get the key."
+msgstr "Mit einem eigenen, kostenlosen TMDB-Schlüssel sucht TV Cutter den Film heraus und benennt ihn „Titel (Jahr)“ - so erkennt Kodis Filmbibliothek ihn zuverlässig. Auswählen für Details und die Anleitung zum Schlüssel."
+
+msgctxt "#32262"
+msgid "The short \"API Key\" (32 characters) from themoviedb.org > Settings > API; the long \"API Read Access Token\" works too. Empty: no movie search, you type the name yourself."
+msgstr "Der kurze „API Key“ (32 Zeichen) von themoviedb.org > Einstellungen > API; das lange „API Read Access Token“ geht auch. Leer: keine Filmsuche, der Name wird von Hand eingegeben."
+
+msgctxt "#32263"
+msgid "Language of the titles TMDB finds, e.g. de-DE for German titles, en-US for English ones."
+msgstr "Sprache der Titel, die TMDB findet, z. B. de-DE für deutsche, en-US für englische Titel."
+
+msgctxt "#32264"
+msgid "The Movie Database (TMDB) in TV Cutter"
+msgstr "The Movie Database (TMDB) in TV Cutter"
+
+msgctxt "#32265"
+msgid "[B]What it does[/B]\nWhen you save a cut movie, TV Cutter suggests the title of the recording. With a TMDB key it also offers \"Search The Movie Database...\": you pick the movie from a list with poster, year and plot, and TV Cutter names the file \"Title (Year)\", e.g. \"Cinderella Story (2004)\". Kodi's movie library recognises movies most reliably by that name - so the movie shows up there with the right poster and details, even when several movies share the title.\nWithout a key everything else works the same; you type the name yourself."
+msgstr "[B]Wozu[/B]\nBeim Speichern eines geschnittenen Films schlägt TV Cutter den Titel der Aufnahme vor. Mit einem TMDB-Schlüssel gibt es zusätzlich „In The Movie Database suchen...“: den Film aus einer Liste mit Poster, Jahr und Inhalt wählen, und TV Cutter benennt die Datei „Titel (Jahr)“, z. B. „Cinderella Story (2004)“. Unter diesem Namen erkennt Kodis Filmbibliothek Filme am zuverlässigsten - der Film erscheint dort mit dem richtigen Poster und allen Infos, auch wenn mehrere Filme gleich heißen.\nOhne Schlüssel funktioniert alles andere genauso; den Namen gibt man dann selbst ein."
+
+msgctxt "#32266"
+msgid "[B]Your own free key (once, about 5 minutes)[/B]\nBest done on a computer - TMDB's form is not made for phones.\n1. Create a free account at www.themoviedb.org and confirm your e-mail address.\n2. Log in, open your account settings and choose \"API\" in the left sidebar (www.themoviedb.org/settings/api).\n3. Request an API key: accept TMDB's terms of use and fill in the short form - personal, non-commercial use; as the application you can enter \"TV Cutter (Kodi add-on)\".\n4. TMDB shows an \"API Key\" (32 characters) and a much longer \"API Read Access Token\". Either works; the short API Key is easier to type with the remote.\n5. Enter it here: Settings > Output > Your TMDB API key. A remote app on the phone (e.g. Kore or Yatse) can type it for you.\nThe key stays in TV Cutter's settings on this device and is only sent to TMDB.\nTry it: cut a recording and choose \"Search The Movie Database...\" when asked for the name."
+msgstr "[B]Eigener kostenloser Schlüssel (einmalig, etwa 5 Minuten)[/B]\nAm besten am Computer - das Formular von TMDB ist nicht für Handys gemacht.\n1. Auf www.themoviedb.org ein kostenloses Konto anlegen und die E-Mail-Adresse bestätigen.\n2. Anmelden, die Kontoeinstellungen öffnen und links „API“ wählen (www.themoviedb.org/settings/api).\n3. Einen API-Schlüssel beantragen: die Nutzungsbedingungen von TMDB akzeptieren und das kurze Formular ausfüllen - private, nicht-kommerzielle Nutzung; als Anwendung z. B. „TV Cutter (Kodi-Add-on)“.\n4. TMDB zeigt einen „API Key“ (32 Zeichen) und ein viel längeres „API Read Access Token“. Beides funktioniert; der kurze API Key ist mit der Fernbedienung leichter einzutippen.\n5. Hier eintragen: Einstellungen > Ausgabe > Eigener TMDB-API-Schlüssel. Eine Fernbedienungs-App auf dem Handy (z. B. Kore oder Yatse) kann ihn eintippen.\nDer Schlüssel bleibt in den Einstellungen von TV Cutter auf diesem Gerät und wird nur an TMDB geschickt.\nAusprobieren: eine Aufnahme schneiden und bei der Frage nach dem Namen „In The Movie Database suchen...“ wählen."
+
+msgctxt "#32267"
+msgid "This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."
+msgstr "Dieses Produkt verwendet TMDB und die TMDB-APIs, wird aber von TMDB weder unterstützt noch zertifiziert oder anderweitig genehmigt."
+
+msgctxt "#32270"
+msgid "Help"
+msgstr "Hilfe"
+
+msgctxt "#32271"
+msgid "Send logs to the developer"
+msgstr "Logs an den Entwickler senden"
+
+msgctxt "#32272"
+msgid "Uploads TV Cutter's logs to paste.kodi.tv (Team Kodi's paste service) and shows a link to pass on to the developer as a GitHub issue."
+msgstr "Lädt die Logs von TV Cutter auf paste.kodi.tv hoch (den Dienst von Team Kodi) und zeigt einen Link, der dem Entwickler als GitHub-Issue gemeldet wird."
+
+msgctxt "#32273"
+msgid "Upload TV Cutter's logs to paste.kodi.tv?\nAnyone who has the link can read them. They contain names of recordings and folder paths, but no passwords."
+msgstr "Die Logs von TV Cutter auf paste.kodi.tv hochladen?\nJeder, der den Link hat, kann sie lesen. Sie enthalten Namen von Aufnahmen und Ordnerpfade, aber keine Passwörter."
+
+msgctxt "#32274"
+msgid "Upload"
+msgstr "Hochladen"
+
+msgctxt "#32275"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgctxt "#32276"
+msgid "Uploading the logs..."
+msgstr "Logs werden hochgeladen..."
+
+msgctxt "#32277"
+msgid "Please report it on {} (a GitHub account is needed) with this link:\n{}"
+msgstr "Bitte auf {} melden (ein GitHub-Konto ist nötig), mit diesem Link:\n{}"
+
+msgctxt "#32278"
+msgid "Uploading failed: {}\nIs the box connected to the internet?"
+msgstr "Hochladen fehlgeschlagen: {}\nIst die Box mit dem Internet verbunden?"
+
+msgctxt "#32279"
+msgid "There are no TV Cutter logs yet."
+msgstr "Es gibt noch keine Logs von TV Cutter."
+
+msgctxt "#32280"
+msgid "Or scan the code with a phone: it opens a new issue with the link filled in."
+msgstr "Oder den Code mit dem Handy scannen: er öffnet ein neues Issue mit dem Link darin."
+
+msgctxt "#32156"
+msgid "Number keys only for the editor (disables Kodi's jump-to-time input while editing)"
+msgstr "Zifferntasten nur für den Editor (schaltet Kodis Zeitsprung-Eingabe beim Bearbeiten ab)"
+
+msgctxt "#32088"
+msgid "Data and images from TMDB"
+msgstr "Daten und Bilder von TMDB"
+
+msgctxt "#32089"
+msgid "TMDB did not accept the API key - please check it in the settings (Output > Your TMDB API key)."
+msgstr "TMDB hat den API-Schlüssel nicht angenommen - bitte in den Einstellungen prüfen (Ausgabe > Eigener TMDB-API-Schlüssel)."
+
+msgctxt "#32157"
+msgid "Remote control keys"
+msgstr "Tasten der Fernbedienung"
+
+msgctxt "#32158"
+msgid "Arrows (frames), FF/Rew, Skip, OK = mark"
+msgstr "Pfeile, Spulen, Sprung, OK = Marke"
+
+msgctxt "#32159"
+msgid "Number keys (1-9, 5 = mark)"
+msgstr "Zifferntasten (1-9, 5 = Marke)"
+
+msgctxt "#32160"
+msgid "Assign keys..."
+msgstr "Tasten zuweisen..."
+
+msgctxt "#32161"
+msgid "Press the key for:"
+msgstr "Taste drücken für:"
+
+msgctxt "#32162"
+msgid "Back: cancel          (arrows and OK move through the editor and cannot be assigned)"
+msgstr "Zurück: abbrechen          (Pfeile und OK steuern den Editor)"
+
+msgctxt "#32163"
+msgid "Arrows and OK cannot be assigned - please press another key"
+msgstr "Pfeile und OK sind nicht zuweisbar - bitte eine andere Taste drücken"
+
+msgctxt "#32165"
+msgid "No key pressed - nothing changed"
+msgstr "Keine Taste gedrückt - nichts geändert"
+
+msgctxt "#32166"
+msgid "Built in: {}"
+msgstr "Vorgegeben: {}"
+
+msgctxt "#32167"
+msgid "Remove all own keys"
+msgstr "Alle eigenen Tasten entfernen"
+
+msgctxt "#32168"
+msgid "Remove all own keys? The built-in keys stay."
+msgstr "Alle eigenen Tasten entfernen? Die vorgegebenen Tasten bleiben."
+
+msgctxt "#32169"
+msgid "Press a new key"
+msgstr "Neue Taste drücken"
+
+msgctxt "#32170"
+msgid "Set mark"
+msgstr "Marke setzen"
+
+msgctxt "#32171"
+msgid "Undo"
+msgstr "Rückgängig"
+
+msgctxt "#32172"
+msgid "Jump to the next mark"
+msgstr "Zur nächsten Marke springen"
+
+msgctxt "#32173"
+msgid "Play / pause"
+msgstr "Wiedergabe / Pause"
+
+msgctxt "#32174"
+msgid "Small step back ({} s, paused {})"
+msgstr "Kleiner Schritt zurück ({} s, pausiert {})"
+
+msgctxt "#32175"
+msgid "Small step forward ({} s, paused {})"
+msgstr "Kleiner Schritt vor ({} s, pausiert {})"
+
+msgctxt "#32176"
+msgid "Medium step back ({} s, paused {})"
+msgstr "Mittlerer Schritt zurück ({} s, pausiert {})"
+
+msgctxt "#32177"
+msgid "Medium step forward ({} s, paused {})"
+msgstr "Mittlerer Schritt vor ({} s, pausiert {})"
+
+msgctxt "#32178"
+msgid "Big step back ({} s, paused {})"
+msgstr "Großer Schritt zurück ({} s, pausiert {})"
+
+msgctxt "#32179"
+msgid "Big step forward ({} s, paused {})"
+msgstr "Großer Schritt vor ({} s, pausiert {})"
+
+msgctxt "#32181"
+msgid "Leave the editor"
+msgstr "Editor verlassen"
+
+msgctxt "#32183"
+msgid "Remove own key"
+msgstr "Eigene Taste entfernen"
+
+msgctxt "#32184"
+msgid "{} is already your key for \"{}\". Use it for \"{}\" instead?"
+msgstr "{} ist schon die eigene Taste für „{}“. Stattdessen für „{}“ verwenden?"
+
+msgctxt "#32185"
+msgid "{} is a built-in key for \"{}\". Use it for \"{}\" instead? (\"{}\" keeps its other keys.)"
+msgstr "{} ist eine vorgegebene Taste für „{}“. Stattdessen für „{}“ verwenden? („{}“ behält seine anderen Tasten.)"
+
+msgctxt "#32186"
+msgid "{} is already a key for \"{}\""
+msgstr "{} ist schon eine Taste für „{}“"
+
+msgctxt "#32187"
+msgid "{}: {}"
+msgstr "{}: {}"
+
+msgctxt "#32188"
+msgid "remote"
+msgstr "Fernbedienung"
+
+msgctxt "#32189"
+msgid "keyboard"
+msgstr "Tastatur"
+
+msgctxt "#32190"
+msgid "media key"
+msgstr "Medientaste"
+
+msgctxt "#32191"
+msgid "Key code {}"
+msgstr "Tastencode {}"
+
+msgctxt "#32192"
+msgid " (long press)"
+msgstr " (lang gedrückt)"
+
+msgctxt "#32193"
+msgid "frames"
+msgstr "Bilder"
+
+msgctxt "#32194"
+msgid "Left"
+msgstr "Links"
+
+msgctxt "#32195"
+msgid "Right"
+msgstr "Rechts"
+
+msgctxt "#32196"
+msgid "Back"
+msgstr "Zurück"
+
+msgctxt "#32200"
+msgid "Jump to the previous scene cut"
+msgstr "Zum vorherigen Szenenwechsel springen"
+
+msgctxt "#32201"
+msgid "Jump to the next scene cut"
+msgstr "Zum nächsten Szenenwechsel springen"
+
+msgctxt "#32202"
+msgid "Scene cuts (searched in the background - switch off on slow devices)"
+msgstr "Szenenwechsel (im Hintergrund gesucht - auf langsamen Geräten abschalten)"
+
+msgctxt "#32203"
+msgid "Offer to move a mark to the nearest scene cut"
+msgstr "Verschieben einer Marke zum nächstgelegenen Szenenwechsel anbieten"
+
+msgctxt "#32204"
+msgid "Search range around a mark (seconds)"
+msgstr "Suchbereich um eine Marke (Sekunden)"
+
+msgctxt "#32205"
+msgid "Find scene cuts around the position (keys: previous / next scene cut)"
+msgstr "Szenenwechsel um die Position finden (Tasten: vorheriger / nächster Szenenwechsel)"
+
+msgctxt "#32206"
+msgid "Scene cut {} frames from the mark (between {} and {}). Move the mark to the cut?"
+msgstr "Szenenwechsel {} Bilder von der Marke entfernt (zwischen {} und {}). Marke dorthin verschieben?"
+
+msgctxt "#32207"
+msgid "Mark moved back: cut after {}"
+msgstr "Marke zurückgesetzt: Schnitt nach {}"
+
+msgctxt "#32208"
+msgid "Searching for the scene cut..."
+msgstr "Suche den Szenenwechsel..."
+
+msgctxt "#32209"
+msgid "No scene cut found"
+msgstr "Kein Szenenwechsel gefunden"
+
+msgctxt "#32210"
+msgid "Skipping to scene cuts is switched off (settings > Editor > Scene cuts)"
+msgstr "Springen zu Szenenwechseln ist abgeschaltet (Einstellungen > Editor > Szenenwechsel)"
+
+msgctxt "#32211"
+msgid "Mark moved to the scene cut between {} and {}"
+msgstr "Marke zum Szenenwechsel zwischen {} und {} verschoben"
+
+msgctxt "#32220"
+msgid "Key mapping"
+msgstr "Tastenbelegung"
+
+msgctxt "#32221"
+msgid "Change keys..."
+msgstr "Tasten ändern..."
+
+msgctxt "#32222"
+msgid "Close"
+msgstr "Schließen"
+
+msgctxt "#32223"
+msgid "Cut list"
+msgstr "Schnittliste"
+
+msgctxt "#32224"
+msgid "Own key: {}"
+msgstr "Eigene Taste: {}"
+
+msgctxt "#32225"
+msgid "Moving around"
+msgstr "Bewegen"
+
+msgctxt "#32230"
+msgid "Cuts at the red bar after the frame in the big picture. 1st mark = start of the ad: set it with the last frame you keep in the picture. 2nd mark = end of the ad: set it with the last frame of the ad in the picture. Everything between the two marks is cut out."
+msgstr "Schneidet am roten Balken hinter dem großen Bild. 1. Marke = Anfang der Werbung: setzen, wenn das letzte Bild, das bleiben soll, groß zu sehen ist. 2. Marke = Ende der Werbung: setzen, wenn das letzte Bild der Werbung groß zu sehen ist. Alles zwischen den beiden Marken wird herausgeschnitten."
+
+msgctxt "#32231"
+msgid "Takes back the last mark."
+msgstr "Nimmt die letzte Marke zurück."
+
+msgctxt "#32232"
+msgid "Jumps to the next mark after the current position. Paused, it shows the frame before the cut, so the red bar lies on the cut."
+msgstr "Springt zur nächsten Marke nach der aktuellen Position. Pausiert ist das Bild vor dem Schnitt zu sehen, sodass der rote Balken auf dem Schnitt liegt."
+
+msgctxt "#32233"
+msgid "Plays or pauses. Paused, the big picture and the frame strip below it show exact frames, so marks are frame-exact."
+msgstr "Startet oder pausiert die Wiedergabe. Pausiert zeigen das große Bild und die Bildleiste darunter exakte Bilder, so werden Marken bildgenau."
+
+msgctxt "#32234"
+msgid "Playing: jumps {} s back. Paused: goes {} back."
+msgstr "Wiedergabe: springt {} s zurück. Pausiert: geht {} zurück."
+
+msgctxt "#32235"
+msgid "Playing: jumps {} s forward. Paused: goes {} forward."
+msgstr "Wiedergabe: springt {} s vor. Pausiert: geht {} vor."
+
+msgctxt "#32236"
+msgid "Jumps to the previous scene cut (a hard cut, black frames or a fade). Paused, it shows the frame before the cut. The cuts around the position are searched in the background."
+msgstr "Springt zum vorherigen Szenenwechsel (harter Schnitt, schwarze Bilder oder Überblendung). Pausiert ist das Bild vor dem Wechsel zu sehen. Die Wechsel um die Position werden im Hintergrund gesucht."
+
+msgctxt "#32237"
+msgid "Jumps to the next scene cut (a hard cut, black frames or a fade). Paused, it shows the frame before the cut. The cuts around the position are searched in the background."
+msgstr "Springt zum nächsten Szenenwechsel (harter Schnitt, schwarze Bilder oder Überblendung). Pausiert ist das Bild vor dem Wechsel zu sehen. Die Wechsel um die Position werden im Hintergrund gesucht."
+
+msgctxt "#32238"
+msgid "Leaves the editor and asks whether to keep the cut list."
+msgstr "Verlässt den Editor und fragt, ob die Schnittliste behalten werden soll."
+
+msgctxt "#32239"
+msgid "Up / Down: from the video to the cut list and to the buttons. There the arrows move between them and OK presses. Back: from there back to the video; on the video, Back leaves the editor."
+msgstr "Hoch / Runter: vom Video zur Schnittliste und zu den Schaltflächen. Dort bewegen die Pfeile zwischen ihnen, OK drückt. Zurück: von dort zurück zum Video; auf dem Video verlässt Zurück den Editor."
+
+msgctxt "#32240"
+msgid "Up to the cut list, then OK on a row: go to the start or the end of that cut, or delete it."
+msgstr "Hoch zur Schnittliste, dann OK auf einer Zeile: zum Anfang oder Ende dieses Schnitts gehen oder ihn löschen."
+
+msgctxt "#32241"
+msgid "Arrows, OK, Back"
+msgstr "Pfeile, OK, Zurück"
+
+msgctxt "#32242"
+msgid "Up, then OK"
+msgstr "Hoch, dann OK"
+
+msgctxt "#32250"
+msgid "START"
+msgstr "ANFANG"
+
+msgctxt "#32251"
+msgid "END"
+msgstr "ENDE"
+
+msgctxt "#32300"
+msgid "Play"
+msgstr "Wiedergabe"
+
+msgctxt "#32301"
+msgid "Pause"
+msgstr "Pause"
+
+msgctxt "#32302"
+msgid "Stop"
+msgstr "Stopp"
+
+msgctxt "#32303"
+msgid "Fast forward"
+msgstr "Vorspulen"
+
+msgctxt "#32304"
+msgid "Rewind"
+msgstr "Zurückspulen"
+
+msgctxt "#32305"
+msgid "Skip +"
+msgstr "Sprung vor"
+
+msgctxt "#32306"
+msgid "Skip -"
+msgstr "Sprung zurück"
+
+msgctxt "#32307"
+msgid "Red"
+msgstr "Rot"
+
+msgctxt "#32308"
+msgid "Green"
+msgstr "Grün"
+
+msgctxt "#32309"
+msgid "Yellow"
+msgstr "Gelb"
+
+msgctxt "#32310"
+msgid "Blue"
+msgstr "Blau"
+
+msgctxt "#32311"
+msgid "Info"
+msgstr "Info"
+
+msgctxt "#32312"
+msgid "Menu"
+msgstr "Menü"
+
+msgctxt "#32313"
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "#32314"
+msgid "Display"
+msgstr "Anzeige"
+
+msgctxt "#32315"
+msgid "Record"
+msgstr "Aufnahme"
+
+msgctxt "#32316"
+msgid "Subtitle"
+msgstr "Untertitel"
+
+msgctxt "#32317"
+msgid "Language"
+msgstr "Sprache"
+
+msgctxt "#32318"
+msgid "Teletext"
+msgstr "Videotext"
+
+msgctxt "#32319"
+msgid "Guide"
+msgstr "Programmführer"
+
+msgctxt "#32320"
+msgid "Mute"
+msgstr "Stumm"
+
+msgctxt "#32321"
+msgid "Volume +"
+msgstr "Lauter"
+
+msgctxt "#32322"
+msgid "Volume -"
+msgstr "Leiser"
+
+msgctxt "#32323"
+msgid "Channel +"
+msgstr "Kanal +"
+
+msgctxt "#32324"
+msgid "Channel -"
+msgstr "Kanal -"
+
+msgctxt "#32325"
+msgid "Page +"
+msgstr "Seite +"
+
+msgctxt "#32326"
+msgid "Page -"
+msgstr "Seite -"
+
+msgctxt "#32327"
+msgid "OK"
+msgstr "OK"
+
+msgctxt "#32328"
+msgid "Up"
+msgstr "Hoch"
+
+msgctxt "#32329"
+msgid "Down"
+msgstr "Runter"
+
+msgctxt "#32330"
+msgid "Playlist"
+msgstr "Wiedergabeliste"
+
+msgctxt "#32331"
+msgid "Eject"
+msgstr "Auswerfen"
+
+msgctxt "#32332"
+msgid "Power"
+msgstr "Ein/Aus"
+
+msgctxt "#32333"
+msgid "Live TV"
+msgstr "Live-TV"
+
+msgctxt "#32334"
+msgid "Recorded TV"
+msgstr "Aufnahmen"
+
+msgctxt "#32335"
+msgid "EPG search"
+msgstr "EPG-Suche"
+
+msgctxt "#32336"
+msgid "Clear"
+msgstr "Löschen"
+
+msgctxt "#32337"
+msgid "Enter"
+msgstr "Enter"
+
+msgctxt "#32338"
+msgid "Start"
+msgstr "Start"
+
+msgctxt "#32339"
+msgid "Live radio"
+msgstr "Live-Radio"
+
+msgctxt "#32340"
+msgid "Space"
+msgstr "Leertaste"
+
+msgctxt "#32341"
+msgid "Play/Pause"
+msgstr "Wiedergabe/Pause"
+
+msgctxt "#32342"
+msgid "Next track"
+msgstr "Nächster Titel"
+
+msgctxt "#32343"
+msgid "Previous track"
+msgstr "Vorheriger Titel"
+
+msgctxt "#32344"
+msgid "Page up"
+msgstr "Bild auf"
+
+msgctxt "#32345"
+msgid "Page down"
+msgstr "Bild ab"
+
+msgctxt "#32346"
+msgid "Home"
+msgstr "Pos1"
+
+msgctxt "#32347"
+msgid "End"
+msgstr "Ende"
+
+msgctxt "#32348"
+msgid "Insert"
+msgstr "Einfg"
+
+msgctxt "#32349"
+msgid "Delete"
+msgstr "Entf"
+
+msgctxt "#32350"
+msgid "Tab"
+msgstr "Tab"
+
+msgctxt "#32351"
+msgid "Esc"
+msgstr "Esc"
+
+msgctxt "#32352"
+msgid "Backspace"
+msgstr "Rücktaste"
+
+msgctxt "#32353"
+msgid "Return"
+msgstr "Eingabe"
+
+msgctxt "#32354"
+msgid "Print screen"
+msgstr "Druck"
+
+msgctxt "#32360"
+msgid "Ctrl"
+msgstr "Strg"
+
+msgctxt "#32361"
+msgid "Shift"
+msgstr "Umschalt"
+
+msgctxt "#32362"
+msgid "Alt"
+msgstr "Alt"
+
+msgctxt "#32363"
+msgid "Super"
+msgstr "Super"
+
+msgctxt "#32364"
+msgid "Meta"
+msgstr "Meta"
